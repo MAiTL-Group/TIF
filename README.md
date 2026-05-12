@@ -70,14 +70,6 @@ Evaluate on GSM8K test set (`gsm8k_test_clean`) with greedy decoding.
 
 ## Citation
 
-```bibtex
-@inproceedings{thinkinginflow2026,
-  title={Thinking in Flow: A Dissipative Stabilization Operator for Robust Autoregressive Reasoning},
-  author={},
-  booktitle={International Conference on Machine Learning},
-  year={2026}
-}
-```
 
 This codebase is built on [LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory), please also cite:
 

@@ -1,0 +1,16 @@
+{
+  "gsm8k_train_clean": {
+    "file_name": "gsm8k_train_clean.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations"
+    }
+  },
+  "gsm8k_test_clean": {
+    "file_name": "gsm8k_test_clean.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations"
+    }
+  }
+}

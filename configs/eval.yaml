@@ -1,0 +1,26 @@
+### model
+model_name_or_path: IKEJAY/gsm8k-ode-llama32-3b
+trust_remote_code: true
+
+### ODE configuration
+use_ode: true
+
+### method
+stage: sft
+finetuning_type: full
+
+### dataset
+eval_dataset: gsm8k_test_clean
+template: llama3
+cutoff_len: 32768
+
+### output
+output_dir: saves/gsm8k_ode_alpha100/eval
+
+### generation
+num_samples: 1
+max_new_tokens: 512
+do_sample: false
+seed: 42
+
+# CUDA_VISIBLE_DEVICES=0 python scripts/vllm_infer.py --config configs/eval.yaml
