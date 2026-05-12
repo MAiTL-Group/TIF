@@ -70,19 +70,19 @@ Evaluate on GSM8K test set (`gsm8k_test_clean`) with greedy decoding.
 
 ## Citation
 
-
-This codebase is built on [LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory), please also cite:
-
 ```bibtex
-@inproceedings{zheng2024llamafactory,
-  title={LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models},
-  author={Zheng, Yaowei and Zhang, Richong and Zhang, Junhao and Ye, Yanhan and Luo, Zheyan and Feng, Zhangchi and Ma, Yongqiang},
-  booktitle={Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics},
-  year={2024}
+@inproceedings{thinkinginflow2026,
+  title={Thinking in Flow: A Dissipative Stabilization Operator for Robust Autoregressive Reasoning},
+  author={},
+  booktitle={International Conference on Machine Learning},
+  year={2026}
 }
 ```
 
+## Acknowledgments
+
+This implementation is built on [LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory). We thank the LLaMA-Factory team for their excellent framework.
+
 ## License
 
-This project is released under the [Apache 2.0 License](LICENSE), following the original LLaMA-Factory license.
-# TIF
+This project is released under the [Apache 2.0 License](LICENSE).
